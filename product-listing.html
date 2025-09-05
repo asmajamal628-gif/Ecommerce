@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ecommerce — Header & Footer (Desktop)</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="css/list.css">
+</head>
+<body>
+  <div class="page-wrapper">
+
+    <!-- Header -->
+    <header class="header" id="site-header">
+      <div class="container header-inner">
+        <!-- Brand -->
+        <div class="brand">
+          <!-- Replace src with your exported logo -->
+          <img src="assets/logo.png" alt="Brand logo" class="brand-logo">
+        </div>
+
+        <!-- Search + category -->
+        <form class="search-form" role="search" aria-label="Site search">
+  <div class="search-group">
+    <input class="search-input" type="search" name="q" placeholder="Search" aria-label="Search" />
+    <select class="category-select" aria-label="Category">
+      <option>All category</option>
+      <option>Electronics</option>
+      <option>Fashion</option>
+      <option>Home</option>
+    </select>
+    <button class="search-btn" type="submit">Search</button>
+  </div>
+</form>
+
+
+        <!-- Right-side actions -->
+        <nav class="header-actions" role="navigation" aria-label="User actions">
+          <button class="action" type="button" aria-label="Profile"><img src="assets/Profile.png" alt="user" ></button>
+          <button class="action" type="button" aria-label="Messages"><img src="assets/Message.png" alt="Messages" ></button>
+          <button class="action" type="button" aria-label="Orders"><img src="assets/Orders.png" alt="Orders" ></button>
+          <a class="action" href="cart.html" type="button" aria-label="Cart"><img src="assets/Cart.png" alt="cart"></a>
+        </nav>
+      </div>
+
+    
+      <!-- Secondary navigation -->
+      <div class="container nav-secondary" role="navigation" aria-label="Main categories">
+        <ul class="main-nav">
+          <li class="menu-icon" aria-hidden="true">☰</li>
+          <li><a href="#">All category</a></li>
+          <li><a href="#">Hot offers</a></li>
+          <li><a href="#">Gift boxes</a></li>
+          <li><a href="#">Projects</a></li>
+          <li><a href="#">Menu item</a></li>
+          <li><a href="#">
+            Help <img src="assets/arrow.png" alt="arrow" class="arrow-icon">
+          </a></li>
+        </ul>
+      
+        <div class="nav-right">
+          <button class="nav-select" type="button">
+            English, USD <img src="assets/arrow.png" alt="arrow" class="arrow-icon">
+          </button>
+          <button class="nav-select" type="button">
+            Ship to <img src="assets/flag.png" alt="Germany flag" class="flag-icon"> <img src="assets/arrow.png" alt="arrow" class="arrow-icon">
+        </div>
+      </div>
+
+      <nav class="breadcrumbs" aria-label="Breadcrumb">Home › Category › <span id="crumbTitle"></span></nav>
+
+  <div class="product-container">
+    
+    <!-- LEFT: Product Image -->
+    <div class="product-images">
+      <div class="product-image-box">
+        <img id="mainImage" src="assets/image 34.png" alt="Product Image" class="product-image">
+      </div>
+      
+      <div class="thumbs">
+        <img src="assets/Image (3).png" onclick="changeImage(this)">
+        <img src="assets/Image (1).png" onclick="changeImage(this)">
+        <img src="assets/Image (3).png" onclick="changeImage(this)">
+        <img src="assets/Image (2).png" onclick="changeImage(this)">
+      </div>
+    </div>
+
+    <!-- CENTER: Details -->
+    <div class="product-details">
+      <div class="stock">✔ In stock</div>
+      <div class="title">Mens Long Sleeve T-shirt Cotton Base Layer Slim Muscle</div>
+      <div class="rating">
+        ★★★★★☆ <span class="score">9.3</span> 
+        <span class="reviews"><i class="fa-regular fa-comment"></i> 32 reviews</span> 
+        <span class="sold"><i class="fa-solid fa-cart-shopping"></i> 134 sold</span>
+      </div>
+      
+
+      <div class="price-box">
+        <div class="tier">
+          <div class="price">$98.00</div>
+          <div class="quantity">50–100 pcs</div>
+        </div>
+        <div class="tier">
+          <div class="price">$90.00</div>
+          <div class="quantity">100–700 pcs</div>
+        </div>
+        <div class="tier">
+          <div class="price">$78.00</div>
+          <div class="quantity">700+ pcs</div>
+        </div>
+      </div>
+      
+
+      <div class="details-list">
+        <p><strong>Price:</strong> Negotiable</p>
+        <p><strong>Type:</strong> Classic shoes</p>
+        <p><strong>Material:</strong> Plastic material</p>
+        <p><strong>Design:</strong> Modern nice</p>
+        <p><strong>Customization:</strong> Customized logo & packages</p>
+        <p><strong>Protection:</strong> Refund Policy</p>
+        <p><strong>Warranty:</strong> 2 years full warranty</p>
+      </div>
+    </div>
+
+    <!-- RIGHT: Supplier -->
+  
+    <div class="supplier-card">
+      <div class="supplier-header">
+        <img src="assets/R profile.jpg" alt="Supplier" class="supplier-img">
+        <div class="supplier-info">
+          <h3>Supplier</h3>
+          <p class="company-name">Guanjoi Trading LLC</p>
+        </div>
+      </div>
+    
+      <p><img src="assets/flag.png" class="icon"> Germany, Berlin</p>
+      <p>✅ Verified Seller</p>
+      <p>🌍 Worldwide shipping</p>
+
+      <div class="divider"></div>
+    
+      <button class="inquiry-btn">Send inquiry</button>
+      <button class="profile-btn">Seller's profile</button>
+
+      <div class="save" id="saveBtn">♡ Save for later</div>
+      
+    </div>
+
+
+    
+    
+  
+  </div>
+
+  
+  <div class="container">
+    <!-- LEFT CONTENT -->
+    <div class="left">
+      <!-- Tabs -->
+      <div class="tabs">
+        <button class="tab active" data-tab="description">Description</button>
+        <button class="tab" data-tab="reviews">Reviews</button>
+        <button class="tab" data-tab="shipping">Shipping</button>
+        <button class="tab" data-tab="about">About seller</button>
+      </div>
+
+      <!-- Tab Content -->
+      <div class="tab-content active" id="description">
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+        </p>
+        <p>
+          Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+        </p>
+
+        <!-- Table -->
+        <table class="details-table">
+          <tr><td>Model</td><td>#8786867</td></tr>
+          <tr><td>Style</td><td>Classic style</td></tr>
+          <tr><td>Certificate</td><td>ISO-898921212</td></tr>
+          <tr><td>Size</td><td>34mm x 450mm x 19mm</td></tr>
+          <tr><td>Memory</td><td>36GB RAM</td></tr>
+        </table>
+
+        <!-- Features -->
+        <ul class="features">
+          <li>Some great feature name here</li>
+          <li>Lorem ipsum dolor sit amet, consectetur</li>
+          <li>Duis aute irure dolor in reprehenderit</li>
+          <li>Some great feature name here</li>
+        </ul>
+      </div>
+
+      <div class="tab-content" id="reviews">
+        <p>No reviews yet.</p>
+      </div>
+      <div class="tab-content" id="shipping">
+        <p>Shipping details will go here.</p>
+      </div>
+      <div class="tab-content" id="about">
+        <p>About the seller details here.</p>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDEBAR -->
+    <div class="right">
+      <h3>You may like</h3>
+      <div class="suggestion">
+        <img src="assets/coat.png" alt="">
+        <div><p>Men Blazers Sets Elegant Formal</p><span>$7.00 – $99.50</span></div>
+      </div>
+      <div class="suggestion">
+        <img src="assets/shirt.png" alt="">
+        <div><p>Men Shirt Sleeve Polo Contrast</p><span>$7.00 – $99.50</span></div>
+      </div>
+      <div class="suggestion">
+        <img src="assets/shorts.png" alt="">
+        <div><p>Apple Watch Series Space Gray</p><span>$7.00 – $99.50</span></div>
+      </div>
+      <div class="suggestion">
+        <img src="assets/jacket.png" alt="">
+        <div><p>Basketball Crew Socks Long Stuff</p><span>$7.00 – $99.50</span></div>
+      </div>
+      <div class="suggestion">
+        <img src="assets/bag.png" alt="">
+        <div><p>New Summer Men castrol T-Shirts</p><span>$7.00 – $99.50</span></div>
+      </div>
+    </div>
+  </div>
+
+  
+  <section class="related-section">
+    <h2>Related products</h2>
+    <div class="related-products">
+      
+      <div class="product-card">
+        <img src="assets/wallet.png" alt="Product">
+        <p class="product-title">Xiaomi Redmi 8 Original</p>
+        <p class="product-price">$32.00–$40.00</p>
+      </div>
+      
+      <div class="product-card">
+        <img src="assets/watch.png" alt="Product">
+        <p class="product-title">Xiaomi Redmi 8 Original</p>
+        <p class="product-price">$32.00–$40.00</p>
+      </div>
+      
+      <div class="product-card">
+        <img src="assets/headphone w.png" alt="Product">
+        <p class="product-title">Xiaomi Redmi 8 Original</p>
+        <p class="product-price">$32.00–$40.00</p>
+      </div>
+      
+      <div class="product-card">
+        <img src="assets/shorts.png" alt="Product">
+        <p class="product-title">Xiaomi Redmi 8 Original</p>
+        <p class="product-price">$32.00–$40.00</p>
+      </div>
+      
+      <div class="product-card">
+        <img src="assets/electric kettle.png" alt="Product">
+        <p class="product-title">Xiaomi Redmi 8 Original</p>
+        <p class="product-price">$32.00–$40.00</p>
+      </div>
+      
+      <div class="product-card">
+        <img src="assets/rasm.png" alt="Product">
+        <p class="product-title">Xiaomi Redmi 8 Original</p>
+        <p class="product-price">$32.00–$40.00</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="discount-banner">
+    <div class="discount-text">
+      <h3>Super discount on more than 100 USD</h3>
+      <p>Have you ever finally just write dummy info</p>
+    </div>
+    <button class="shop-btn">Shop now</button>
+  </section>
+
+
+
+
+  
+
+
+
+      <!-- remove the separate .topbar block -->
+      
+
+    <!-- Main content placeholder -->
+    
+
+
+
+        
+       
+
+      
+          
+
+   
+
+
+    <!-- RIGHT: Newsletter (keeps your current styles for inputs/buttons) -->
+    
+
+
+    <!-- Footer -->
+    <!-- ===== FOOTER TOP (white box) ===== -->
+<div class="footer-box">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <img src="assets/logo.png" alt="Brand" class="brand-logo">
+      
+      <div class="brand-desc">
+        <p>Best information about the company goes here but now lorem ipsum is</p>
+        <div class="social">
+          <a href="#"><img src="assets/facebook3.png" alt="Facebook"></a>
+          <a href="#"><img src="assets/twitter3.png" alt="Twitter"></a>
+          <a href="#"><img src="assets/linkedin3.png" alt="LinkedIn"></a>
+          <a href="#"><img src="assets/instagram3.png" alt="instagram"></i></a>
+          <a href="#"><img src="assets/youtube3.png" alt="Youtube"></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-links">
+      <div class="col">
+        <h4>About</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Find store</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Blogs</a></li>
+        </ul>
+      </div>
+
+      <div class="col">
+        <h4>Partnership</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Find store</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Blogs</a></li>
+        </ul>
+      </div>
+
+      <div class="col">
+        <h4>Information</h4>
+        <ul>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Money Refund</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Contact us</a></li>
+        </ul>
+      </div>
+
+      <div class="col">
+        <h4>For users</h4>
+        <ul>
+          <li><a href="#">Login</a></li>
+          <li><a href="#">Register</a></li>
+          <li><a href="#">Settings</a></li>
+          <li><a href="#">My Orders</a></li>
+        </ul>
+      </div>
+
+      <div class="col app-col">
+        <h4>Get app</h4>
+        <a href="#"><img src="assets/market-button.png" alt="App Store" class="app-badge"></a>
+        <a href="#"><img src="assets/market-button copy.png" alt="Google Play" class="app-badge"></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- ===== FOOTER BOTTOM (gray strip) ===== -->
+<div class="footer-bottom">
+  <div class="container-bottom">
+    <div class="copyright">© 2023 Ecommerce.</div>
+    <div class="lang">
+      <img src="assets/icon.png" alt="en" class="flag"><span>English</span>
+      <img src="assets/expand_less.png" alt="arrow" class="arrow-icon">
+    </div>
+  </div>
+</div>
+
+
+
+  <!-- Main script -->
+  <script src="js/list.js"></script>
+</body>
+</html>

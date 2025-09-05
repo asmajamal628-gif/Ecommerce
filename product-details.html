@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ecommerce — Header & Footer (Desktop)</title>
+  
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-wrapper">
+
+    <!-- Header -->
+    <header class="header" id="site-header">
+      <div class="container header-inner">
+        <!-- Brand -->
+        <div class="brand">
+          <!-- Replace src with your exported logo -->
+          <img src="assets/logo.png" alt="Brand logo" class="brand-logo">
+        </div>
+
+        <!-- Search + category -->
+        <form class="search-form" role="search" aria-label="Site search">
+  <div class="search-group">
+    <input class="search-input" type="search" name="q" placeholder="Search" aria-label="Search" />
+    <select class="category-select" aria-label="Category">
+      <option>All category</option>
+      <option>Electronics</option>
+      <option>Fashion</option>
+      <option>Home</option>
+    </select>
+    <button class="search-btn" type="submit">Search</button>
+  </div>
+</form>
+
+
+        <!-- Right-side actions -->
+        <nav class="header-actions" role="navigation" aria-label="User actions">
+          <button class="action" type="button" aria-label="Profile"><img src="assets/Profile.png" alt="user" ></button>
+          <button class="action" type="button" aria-label="Messages"><img src="assets/Message.png" alt="Messages" ></button>
+          <button class="action" type="button" aria-label="Orders"><img src="assets/Orders.png" alt="Orders" ></button>
+          <a class="action" href="cart.html" type="button" aria-label="Cart"><img src="assets/Cart.png" alt="cart"></a>
+        </nav>
+      </div>
+
+      <!-- Secondary navigation -->
+      <div class="container nav-secondary" role="navigation" aria-label="Main categories">
+        <ul class="main-nav">
+          <li class="menu-icon" aria-hidden="true">☰</li>
+          <li class="dropdown">
+            <a href="#" class="dropbtn">All category</a>
+            <ul class="dropdown-content">
+              <li><a href="#">Clothes</a></li>
+              <li><a href="#">Men's Wear</a></li>
+              <li><a href="product-details.html">Tech</a></li>
+              <li><a href="product-details.html">Accessories</a></li>
+            </ul>
+          </li>
+          <li><a href="#">Hot offers</a></li>
+          <li><a href="#">Gift boxes</a></li>
+          <li><a href="#">Projects</a></li>
+          <li><a href="#">Menu item</a></li>
+          <li><a href="#">
+            Help <img src="assets/arrow.png" alt="arrow" class="arrow-icon">
+          </a></li>
+        </ul>
+      
+        <div class="nav-right">
+          <button class="nav-select" type="button">
+            English, USD <img src="assets/arrow.png" alt="arrow" class="arrow-icon">
+          </button>
+          <button class="nav-select" type="button">
+            Ship to <img src="assets/flag.png" alt="Germany flag" class="flag-icon"> <img src="assets/arrow.png" alt="arrow" class="arrow-icon">
+        </div>
+      </div>
+
+      <nav class="breadcrumbs" aria-label="Breadcrumb">Home › Category › Tech <span id="crumbTitle"></span></nav>
+   
+<!-- ===== START: category(left) — topbar+results (right) layout ===== -->
+<section class="container product-layout">
+
+  <!-- LEFT: Category / Filters column (fixed width) -->
+  <aside class="filters-left" aria-label="Category & filters">
+
+    <div class="filter-block" data-block="category">
+      <!-- PRODUCTS LEFT (topbar + results) / FILTERS RIGHT layout -->
+  
+  
+  
+  
+      <div class="filter-head">
+        
+        <h4>Category</h4>
+        <div class="chev">▾</div>
+      </div>
+  
+      <div class="filter-body">
+        <ul class="filter-list">
+          <!-- show only first 4; See all toggles rest -->
+          <li><label><input type="checkbox" class="filter-category" value="Mobile accessory"> Mobile accessory</label></li>
+          <li><label><input type="checkbox" class="filter-category" value="Electronics"> Electronics</label></li>
+          <li><label><input type="checkbox" class="filter-category" value="Smartphones"> Smartphones</label></li>
+          <li><label><input type="checkbox" class="filter-category" value="Modern tech"> Modern tech</label></li>
+        </ul>
+  
+        <a href="#" class="see-all" data-toggle-more="category">See all</a>
+      </div>
+    </div>
+  
+  
+    <!-- Brands -->
+    <div class="filter-block" data-block="brands">
+      <div class="filter-head">
+        <h4>Brands</h4>
+        <div class="chev">▾</div>
+      </div>
+  
+      <div class="filter-body">
+        <div class="brands">
+          <label><input type="checkbox" class="filter-brand" value="Samsung"> Samsung</label>
+          <label><input type="checkbox" class="filter-brand" value="Apple"> Apple</label>
+          <label><input type="checkbox" class="filter-brand" value="Huawei"> Huawei</label>
+          <label><input type="checkbox" class="filter-brand" value="Poco"> Poco</label>
+          <label><input type="checkbox" class="filter-brand" value="Lenovo"> Lenovo</label>
+        </div>
+  
+        <a href="#" class="see-all" data-toggle-more="brands">See all</a>
+      </div>
+    </div>
+  
+    <!-- Features -->
+    <div class="filter-block" data-block="features">
+      <div class="filter-head">
+        <h4>Features</h4>
+        <div class="chev">▾</div>
+      </div>
+  
+      <div class="filter-body">
+        <ul class="filter-list">
+          <li><label><input type="checkbox" class="filter-feature" value="Metallic"> Metallic</label></li>
+          <li><label><input type="checkbox" class="filter-feature" value="Plastic cover"> Plastic cover</label></li>
+          <li><label><input type="checkbox" class="filter-feature" value="8GB Ram"> 8GB Ram</label></li>
+          <li><label><input type="checkbox" class="filter-feature" value="Super power"> Super power</label></li>
+          <li><label><input type="checkbox" class="filter-feature" value="Large Memory"> Large Memory</label></li>
+        </ul>
+        <a href="#" class="see-all" data-toggle-more="features">See all</a>
+      </div>
+    </div>
+  
+    <!-- Price range -->
+    <div class="filter-block" data-block="price">
+      <div class="filter-head">
+        <h4>Price range</h4>
+        <div class="chev">▾</div>
+      </div>
+  
+      <div class="filter-body">
+        <div class="price-range">
+          <input type="range" id="priceRange" min="0" max="5000" value="1200" />
+          <div class="inputs">
+            <input type="number" id="minPrice" placeholder="Min" min="0" />
+            <input type="number" id="maxPrice" placeholder="Max" min="0" />
+          </div>
+          <div style="display:flex;gap:8px;align-items:center">
+            <button class="apply" id="applyPrice">Apply</button>
+            <div style="margin-left:auto;color:var(--muted);font-size:12px">Verified only</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- Condition -->
+    <div class="filter-block" data-block="condition">
+      <div class="filter-head">
+        <h4>Condition</h4>
+        <div class="chev">▾</div>
+      </div>
+  
+      <div class="filter-body condition">
+        <label><input type="radio" name="condition" value="" checked> Any</label>
+        <label><input type="radio" name="condition" value="Refurbished"> Refurbished</label>
+        <label><input type="radio" name="condition" value="Brand new"> Brand new</label>
+        <label><input type="radio" name="condition" value="Old items"> Old items</label>
+      </div>
+    </div>
+  
+    <!-- Ratings -->
+    <div class="filter-block" data-block="ratings">
+      <div class="filter-head">
+        <h4>Ratings</h4>
+        <div class="chev">▾</div>
+      </div>
+  
+      <div class="filter-body ratings">
+        <label class="star-row"><span class="stars">★★★★★</span><input type="checkbox" class="filter-rating" value="5"> <span style="color:var(--muted);margin-left:6px"> & up</span></label>
+        <label class="star-row"><span class="stars">★★★★☆</span><input type="checkbox" class="filter-rating" value="4"> <span style="color:var(--muted);margin-left:6px"> & up</span></label>
+        <label class="star-row"><span class="stars">★★★☆☆</span><input type="checkbox" class="filter-rating" value="3"> <span style="color:var(--muted);margin-left:6px"> & up</span></label>
+        <label class="star-row"><span class="stars">★★☆☆☆</span><input type="checkbox" class="filter-rating" value="2"> <span style="color:var(--muted);margin-left:6px"> & up</span></label>
+      </div>
+    </div>
+  
+    <div class="filter-bottom-space"></div>
+  </aside>
+    
+  
+  
+  
+        <!-- remove the separate .topbar block -->
+        
+  
+      <!-- Main content placeholder -->
+      <!-- ===== HERO: single white container (paste inside .container) ===== -->
+  
+    
+  
+  
+  
+          
+         
+  
+        
+            
+  
+  
+        
+    <!-- PASTE YOUR FILTER BLOCKS HERE (cut all your existing .filter-block elements and paste them inside this aside) -->
+    <!-- Example - you will paste many .filter-block elements here exactly as they were: -->
+    <!--
+    <div class="filter-block" data-block="category"> ... </div>
+    <div class="filter-block" data-block="brands"> ... </div>
+    ...
+    <div class="filter-bottom-space"></div>
+    -->
+  </aside>
+
+  <!-- RIGHT: Topbar sitting immediately to the right of the category column + results below -->
+  <div class="content-right">
+    <!-- TOP BAR (now to the right of category) -->
+    <header class="results-topbar">
+     
+      <div class="top-controls">
+        <div class="results-info">
+          <strong id="resultsCount">12,911</strong> items in <span class="muted">Mobile accessory</span>
+        </div>
+
+        <div class="top-controls">
+          <label class="control-verified" title="Show only verified sellers">
+            <input id="verifiedOnly" type="checkbox" /> Verified only
+          </label>
+
+        
+
+        <label class="control-sort" title="Sort results">
+          <select id="sortSelect" aria-label="Sort results">
+            <option value="featured">Featured</option>
+            <option value="price-asc">Price: Low → High</option>
+            <option value="price-desc">Price: High → Low</option>
+            <option value="rating">Top rated</option>
+          </select>
+        </label>
+
+        <div class="view-toggle" role="tablist" aria-label="View mode">
+          <button class="vt-btn active" data-view="list" aria-pressed="true" title="List view">☰</button>
+          <button class="vt-btn" data-view="grid" aria-pressed="false" title="Grid view">▦</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- RESULTS area (below topbar) -->
+    <section id="resultsList" class="results-list" aria-live="polite">
+
+      <section id="resultsList" class="results-list">
+        <!-- Card 1 -->
+        <article class="product-card">
+          <img class="p-img" src="assets/phone p.png" alt="Red phone">
+          <div class="p-main">
+            <h3 class="p-title">Canon Cmera EOS 2000, Black 10x zoom</h3>
+            <div class="p-price">
+              <span class="now">$998.00</span>
+              <span class="was">$1128.00</span>
+            </div>
+            <div class="p-meta">
+              <span class="stars">★★★★★</span>
+              <span class="score">7.5</span>
+              <span class="orders">• 154 orders</span>
+              <span class="ship">• Free Shipping</span>
+            </div>
+            <p class="p-desc">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua</p>
+            <a href="#" class="p-link">View details</a>
+          </div>
+          <button class="wish" aria-label="save">♡</button>
+        </article>
+  
+        <!-- Card 2 -->
+        <article class="product-card">
+          <img class="p-img" src="assets/phone n.png" alt="GoPro">
+          <div class="p-main">
+            <h3 class="p-title">GoPro HERO6 4K Action Camera - Black</h3>
+            <div class="p-price">
+              <span class="now">$998.00</span>
+            </div>
+            <div class="p-meta">
+              <span class="stars">★★★★★</span>
+              <span class="score">7.5</span>
+              <span class="orders">• 154 orders</span>
+              <span class="ship">• Free Shipping</span>
+            </div>
+            <p class="p-desc">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            <a href="#" class="p-link">View details</a>
+          </div>
+          <button class="wish" aria-label="save">♡</button>
+        </article>
+        <!-- Card 2 -->
+        <article class="product-card">
+          <img class="p-img" src="assets/phone.png" alt="GoPro">
+          <div class="p-main">
+            <h3 class="p-title">GoPro HERO6 4K Action Camera - Black</h3>
+            <div class="p-price">
+              <span class="now">$998.00</span>
+            </div>
+            <div class="p-meta">
+              <span class="stars">★★★★★</span>
+              <span class="score">7.5</span>
+              <span class="orders">• 154 orders</span>
+              <span class="ship">• Free Shipping</span>
+            </div>
+            <p class="p-desc">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            <a href="#" class="p-link">View details</a>
+          </div>
+          <button class="wish" aria-label="save">♡</button>
+        </article>
+        <!-- Card 2 -->
+        <article class="product-card">
+          <img class="p-img" src="assets/laptop.png" alt="GoPro">
+          <div class="p-main">
+            <h3 class="p-title">GoPro HERO6 4K Action Camera - Black</h3>
+            <div class="p-price">
+              <span class="now">$998.00</span>
+            </div>
+            <div class="p-meta">
+              <span class="stars">★★★★★</span>
+              <span class="score">7.5</span>
+              <span class="orders">• 154 orders</span>
+              <span class="ship">• Free Shipping</span>
+            </div>
+            <p class="p-desc">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            <a href="#" class="p-link">View details</a>
+          </div>
+          <button class="wish" aria-label="save">♡</button>
+        </article>
+        <!-- Card 2 -->
+        <article class="product-card">
+          <img class="p-img" src="assets/watch.png" alt="GoPro">
+          <div class="p-main">
+            <h3 class="p-title">GoPro HERO6 4K Action Camera - Black</h3>
+            <div class="p-price">
+              <span class="now">$998.00</span>
+            </div>
+            <div class="p-meta">
+              <span class="stars">★★★★★</span>
+              <span class="score">7.5</span>
+              <span class="orders">• 154 orders</span>
+              <span class="ship">• Free Shipping</span>
+            </div>
+            <p class="p-desc">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            <a href="#" class="p-link">View details</a>
+          </div>
+          <button class="wish" aria-label="save">♡</button>
+        </article>
+        <!-- Card 2 -->
+        <article class="product-card">
+          <img class="p-img" src="assets/headphone w.png" alt="GoPro">
+          <div class="p-main">
+            <h3 class="p-title">GoPro HERO6 4K Action Camera - Black</h3>
+            <div class="p-price">
+              <span class="now">$998.00</span>
+            </div>
+            <div class="p-meta">
+              <span class="stars">★★★★★</span>
+              <span class="score">7.5</span>
+              <span class="orders">• 154 orders</span>
+              <span class="ship">• Free Shipping</span>
+            </div>
+            <p class="p-desc">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            <a href="#" class="p-link">View details</a>
+          </div>
+          <button class="wish" aria-label="save">♡</button>
+        </article>
+        
+      </section>
+    </div>
+  </section>
+  <!-- ===== END layout ===== -->
+ 
+
+  
+  
+      <!-- product rows will go here (server side or JS inject) -->
+    </section>
+  </div>
+
+</section>
+
+<div class="pagination-wrapper">
+  <label for="show">Show</label>
+  <select id="show">
+    <option value="10" selected>10</option>
+    <option value="20">20</option>
+    <option value="50">50</option>
+  </select>
+
+  <div class="pagination">
+    <a href="product-details.html"  class="page-btn" id="prev">&lt;</a>
+    <a href="product-details.html" class="page-btn active" data-page="1">1</a>
+    <a href="product-details.html" class="page-btn" data-page="2">2</a>
+      <a href="product-details.html" class="page-btn" data-page="3">3</a>
+        <a href="product-details.html" class="page-btn" id="next">&gt;</a>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+    
+    
+
+<!-- ===== END layout ===== -->
+
+      
+
+
+
+
+      <!-- remove the separate .topbar block -->
+      
+
+    <!-- Main content placeholder -->
+    <!-- ===== HERO: single white container (paste inside .container) ===== -->
+
+  
+
+
+
+        
+       
+
+      
+          
+
+   
+
+
+    <!-- RIGHT: Newsletter (keeps your current styles for inputs/buttons) -->
+    <aside class="newsletter">
+      <h4 class="block-title">Subscribe on our newsletter</h4>
+      <p class="newsletter-desc">Get daily news on upcoming offers from many suppliers all over the world</p>
+
+      <form id="newsletter-form" class="newsletter-form" novalidate>
+        <div class="input-row">
+          <input id="newsletter-email" type="email" placeholder="Email" required>
+          <button class="primary-btn" type="submit">Subscribe</button>
+        </div>
+        <div id="newsletter-msg" class="newsletter-msg" role="status" aria-live="polite"></div>
+      </form>
+    </aside>
+  </div>
+</section>
+
+
+
+    <!-- Footer -->
+    <!-- ===== FOOTER TOP (white box) ===== -->
+<div class="footer-box">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <img src="assets/logo.png" alt="Brand" class="brand-logo">
+      
+      <div class="brand-desc">
+        <p>Best information about the company goes here but now lorem ipsum is</p>
+        <div class="social">
+          <a href="#"><img src="assets/facebook3.png" alt="Facebook"></a>
+          <a href="#"><img src="assets/twitter3.png" alt="Twitter"></a>
+          <a href="#"><img src="assets/linkedin3.png" alt="LinkedIn"></a>
+          <a href="#"><img src="assets/instagram3.png" alt="instagram"></i></a>
+          <a href="#"><img src="assets/youtube3.png" alt="Youtube"></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-links">
+      <div class="col">
+        <h4>About</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Find store</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Blogs</a></li>
+        </ul>
+      </div>
+
+      <div class="col">
+        <h4>Partnership</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Find store</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Blogs</a></li>
+        </ul>
+      </div>
+
+      <div class="col">
+        <h4>Information</h4>
+        <ul>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Money Refund</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Contact us</a></li>
+        </ul>
+      </div>
+
+      <div class="col">
+        <h4>For users</h4>
+        <ul>
+          <li><a href="#">Login</a></li>
+          <li><a href="#">Register</a></li>
+          <li><a href="#">Settings</a></li>
+          <li><a href="#">My Orders</a></li>
+        </ul>
+      </div>
+
+      <div class="col app-col">
+        <h4>Get app</h4>
+        <a href="#"><img src="assets/market-button.png" alt="App Store" class="app-badge"></a>
+        <a href="#"><img src="assets/market-button copy.png" alt="Google Play" class="app-badge"></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- ===== FOOTER BOTTOM (gray strip) ===== -->
+<div class="footer-bottom">
+  <div class="container-bottom">
+    <div class="copyright">© 2023 Ecommerce.</div>
+    <div class="lang">
+      <img src="assets/icon.png" alt="en" class="flag"><span>English</span>
+      <img src="assets/expand_less.png" alt="arrow" class="arrow-icon">
+    </div>
+  </div>
+</div>
+
+
+
+  <!-- Main script -->
+  <script src="js/style.js"></script>
+</body>
+</html>

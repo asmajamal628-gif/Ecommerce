@@ -1,0 +1,1071 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ecommerce — Header & Footer (Desktop)</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <div class="page-wrapper">
+
+    <!-- Header -->
+    <header class="header" id="site-header">
+      <div class="container header-inner">
+        <!-- Brand -->
+        <div class="brand">
+          <!-- Replace src with your exported logo -->
+          <img src="assets/logo.png" alt="Brand logo" class="brand-logo">
+        </div>
+
+        <!-- Search + category -->
+        <form class="search-form" role="search" aria-label="Site search">
+  <div class="search-group">
+    <input class="search-input" type="search" name="q" placeholder="Search" aria-label="Search" />
+    <select class="category-select" aria-label="Category">
+      <option>All category</option>
+      <option>Electronics</option>
+      <option>Fashion</option>
+      <option>Home</option>
+    </select>
+    <button class="search-btn" type="submit">Search</button>
+  </div>
+</form>
+
+
+        <!-- Right-side actions -->
+        <nav class="header-actions" role="navigation" aria-label="User actions">
+          <button class="action" data-sidebar="profile" type="button" aria-label="Profile"><img src="assets/Profile.png" alt="user" ></button>
+          <button class="action" data-sidebar="messages" type="button" aria-label="Messages"><img src="assets/Message.png" alt="Messages" ></button>
+          <button class="action" data-sidebar="orders" type="button" aria-label="Orders"><img src="assets/Orders.png" alt="Orders" ></button>
+          <div id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+              <h2 id="sidebarTitle">Title</h2>
+              <span id="closeSidebar" class="close-btn">&times;</span>
+            </div>
+            <div class="sidebar-content" id="sidebarContent">
+              <!-- Dynamic content will be injected here -->
+            </div>
+          </div>
+          <a class="action" href="add.html" type="button" aria-label="Cart"><img src="assets/Cart.png" alt="cart"></a>
+          
+        </nav>
+      </div>
+
+      <!-- Secondary navigation -->
+      <div class="container nav-secondary" role="navigation" aria-label="Main categories">
+        <ul class="main-nav">
+          <li class="menu-icon" id="categoryMenuIcon" aria-hidden="true">☰</li>
+          <!-- Menu Icon -->
+          
+          <!-- New Sidebar -->
+<div id="categorySidebar" class="category-sidebar">
+  <div class="category-sidebar-header">
+    <span id="closeCategorySidebar">&times;</span>
+    <h3>Categories</h3>
+  </div>
+  <ul class="category-sidebar-nav">
+    <li><span class="material-icons">checkroom</span> Clothes and wear</li>
+  <li><span class="material-icons">home</span> Home interiors</li>
+  <li><span class="material-icons">computer</span> Computer and tech</li>
+  <li><span class="material-icons">build</span> Tools, equipments</li>
+  <li><span class="material-icons">sports_soccer</span> Sports and outdoor</li>
+  <li><span class="material-icons">pets</span> Animal and pets</li>
+  <li><span class="material-icons">construction</span> Machinery tools</li>
+  <li><span class="material-icons">more_horiz</span> More category</li>
+  </ul>
+</div>
+<div id="categorySidebarOverlay" class="overlay"></div>
+          <li class="dropdown">
+            <a href="#" class="dropbtn">All category</a>
+            <ul class="dropdown-content">
+              <li><a href="#">Clothes</a></li>
+              <li><a href="#">Men's Wear</a></li>
+              <li><a href="product-details.html">Tech</a></li>
+              <li><a href="product-grid.html">Accessories</a></li>
+            </ul>
+          </li>
+          
+          <li><a href="#" id="hotOffersBtn">Hot offers</a></li>
+          <li><a href="#" id="giftBtn">Gift boxes</a></li>
+          <li><a href="#" id="projectsLink">Projects</a></li>
+          <li><a href="#" id="menuLink">Menu item</a></li>
+          
+          <li class="dropdown help-dropdown">
+            <a href="#" class="dropbtn">
+              Help <img src="assets/arrow.png" alt="arrow" class="arrow-icon">
+            </a>
+            <ul class="dropdown-content">
+              <li><a href="#">Guides</a></li>
+              <li><a href="#">Troubleshooting</a></li>
+              <li><a href="#">Customer Care</a></li>
+            </ul>
+          </li>
+        </ul>
+     
+        
+          
+    
+        
+      
+        <div class="nav-right">
+          <div class="dropdown">
+            <button class="nav-select" id="dropdownBtn" type="button">
+              <span id="selectedOption">English, USD</span>
+              <img src="assets/arrow.png" alt="arrow" class="arrow-icon">
+            </button>
+            <!-- Dropdown Content -->
+            <div class="dropdown-menu" id="dropdownMenu">
+              <strong>🌍 Language</strong>
+              <a href="#" data-lang="English">English</a>
+              <a href="#" data-lang="Español">Español</a>
+              <a href="#" data-lang="Français">Français</a>
+              <a href="#" data-lang="اردو">اردو</a>
+        
+              <hr>
+        
+              <strong>💲 Currency</strong>
+              <a href="#" data-currency="USD">USD ($)</a>
+              <a href="#" data-currency="EUR">EUR (€)</a>
+              <a href="#" data-currency="PKR">PKR (₨)</a>
+              <a href="#" data-currency="INR">INR (₹)</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="dropdown">
+          <button class="nav-select" id="shipBtn" type="button">
+            Ship to <span id="selectedCountry">🇺🇸</span>
+            <img src="assets/arrow.png" alt="arrow" class="arrow-icon">
+          </button>
+          <div class="dropdown-menu" id="shipMenu">
+            <a href="#" data-country="🇺🇸">🇺🇸 USA</a>
+            <a href="#" data-country=" 🇬🇧">🇬🇧 UK</a>
+            <a href="#" data-country="🇵🇰">🇵🇰 Pakistan</a>
+            <a href="#" data-country="🇮🇳">🇮🇳 India</a>
+            <a href="#" data-country=" 🇩🇪">🇩🇪 Germany</a>
+          </div>
+        </div>
+      </div>
+      <!-- remove the separate .topbar block -->
+      <div id="hotOffersPopup" class="hot-offers-popup">
+        <div class="hot-offers-box">
+          <button id="closeOffers" class="close-btn">✖</button>
+          <h2>🔥 Hot Offers</h2>
+          <div class="products">
+            <!-- Product Card 1 -->
+            <div class="product-card">
+              <img src="assets/watch.png" alt="Product">
+              <h3>Smart Watch</h3>
+              <p>$49.99 <span class="old-price">$79.99</span></p>
+              <button class="buy-btn">Add to Cart</button>
+            </div>
+      
+            <!-- Product Card 2 -->
+            <div class="product-card">
+              <img src="assets/headphones.png" alt="Product">
+              <h3>Wireless Headphones</h3>
+              <p>$29.99 <span class="old-price">$59.99</span></p>
+              <button class="buy-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+   </div>
+
+   <div id="giftPopup" class="gift-popup">
+    <div class="gift-content">
+      <button aria-label="Close" id="closeGift" class="gift-close">✖</button>
+
+      <h2>🎁 Gift Boxes</h2>
+      <div class="gift-grid">
+        <div class="gift-item">
+          <img src="assets/luxury.jpeg" alt="Gift Box 1">
+          <p>Luxury Gift Box</p>
+          <span>$29.99</span>
+        </div>
+        <div class="gift-item">
+          <img src="assets/gift.jpeg" alt="Gift Box 2">
+          <p>Birthday Surprise</p>
+          <span>$19.99</span>
+        </div>
+        <div class="gift-item">
+          <img src="assets/phone gift.jpeg" alt="Gift Box 3">
+          <p>Couple’s Gift Box</p>
+          <span>$39.99</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="projectsPopup" class="projects-popup">
+    <div class="projects-content">
+      <button id="closeProjects" class="close-btn">✖</button>
+      <h2>Our Special Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <img src="assets/gift.jpeg" alt="DIY Kit">
+          <h3>DIY Craft Kit</h3>
+          <p>Create your own gift box with our premium DIY supplies.</p>
+        </div>
+        <div class="project-card">
+          <img src="assets/plant 2.jpg" alt="Eco Project">
+          <h3>Eco-Friendly Project</h3>
+          <p>Buy 1 = Plant 1 Tree 🌱 Support sustainability with us.</p>
+        </div>
+        <div class="project-card">
+          <img src="assets/airpods.jpg" alt="Stationery Project">
+          <h3>Creative Stationery</h3>
+          <p>Exclusive hand-designed stationery project for students.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Menu Popup -->
+<div id="menuPopup" class="menu-popup">
+  <div class="menu-content">
+    <button id="closeMenu" class="close-btn">✖</button>
+    <h2>Shop by Category</h2>
+    <div class="menu-grid">
+      <a href="phone.html" class="menu-card">
+        🚗 <h3>Automobile</h3>
+      </a>
+      <a href="clothes.html" class="menu-card">
+        👕 <h3>Clothes</h3>
+      </a>
+      <a href="electronics.html" class="menu-card">
+        💻 <h3>Electronics</h3>
+      </a>
+      <a href="fashion.html" class="menu-card">
+        👗 <h3>Fashion</h3>
+      </a>
+      <a href="home.html" class="menu-card">
+        🏠 <h3>Home</h3>
+      </a>
+    </div>
+  </div>
+</div>
+
+    <!-- Main content placeholder -->
+    <!-- ===== HERO: single white container (paste inside .container) ===== -->
+<section class="hero-card">
+  <div class="hero">
+    <!-- Left list -->
+    <aside class="hero-left">
+      <ul class="sidebar-list">
+        <li class="active">Automobiles</li>
+        <li>Clothes and wear</li>
+        <li>Home interiors</li>
+        <li>Computer and tech</li>
+        <li>Tools, equipments</li>
+        <li>Sports and outdoor</li>
+        <li>Animal and pets</li>
+        <li>Machinery tools</li>
+        <li>More category</li>
+      </ul>
+    </aside>
+
+    <!-- Middle banner -->
+    <div class="hero-main">
+      <div class="hero-banner">
+        <div class="hero-caption">
+          <p class="eyebrow">Latest trending</p>
+          <h2 class="title">Electronic items</h2>
+          <button class="btn-outline">Learn more</button>
+        </div>
+        <img src="assets/Mask group.png" alt="Electronics">
+      </div>
+    </div>
+
+    <!-- Right rail -->
+    <aside class="hero-right">
+      <div class="card profile-card">
+        <div class="profile-top">
+          <img src="assets/Avatar.png" >
+          <div class="hello">Hi, user <span>let’s get started</span></div>
+        </div>
+        <div class="profile-actions"></div>
+        <button class="btn-primary" id="joinBtn">Join now</button>
+        <!-- Popup -->
+<div id="joinPopup" class="popup">
+  <div class="popup-content">
+    <span class="close">&times;</span>
+    <h3>Welcome!</h3>
+    <p>Thank you for joining. Your registration was successful.</p>
+  </div>
+</div>
+        <button class="btn-ghost" id="loginBtn">Log in</button>
+        
+      </div>
+
+      <div class="promo orange">
+        <div>Get US $10 off<br><span>with a new supplier</span></div>
+      </div>
+
+      <div class="promo teal">
+        <div>Send quotes with<br><span>supplier preferences</span></div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+
+<div id="loginPanel" class="login-overlay">
+  <div class="login-sidebar">
+    <button id="closeLogin" class="close-btn">✖</button>
+
+    <!-- Tabs -->
+    <div class="tab-header">
+      <button class="tab-btn active" data-tab="loginTab">Login</button>
+      <button class="tab-btn" data-tab="signupTab">Sign Up</button>
+    </div>
+
+    <!-- Login Form -->
+    <form id="loginTab" class="tab-content active">
+      <h2>Welcome Back</h2>
+      <label>Email</label>
+      <input type="email" placeholder="Enter email" required>
+      
+      <label>Password</label>
+      <input type="password" placeholder="Enter password" required>
+      
+      <button type="submit" class="submit-btn">Login</button>
+      <div class="login-extra">
+        <a href="#">Forgot Password?</a>
+      </div>
+    </form>
+
+    <!-- Signup Form -->
+    <form id="signupTab" class="tab-content">
+      <h2>Create Account</h2>
+      <label>Full Name</label>
+      <input type="text" placeholder="Enter your name" required>
+      
+      <label>Email</label>
+      <input type="email" placeholder="Enter email" required>
+      
+      <label>Password</label>
+      <input type="password" placeholder="Create password" required>
+      
+      <label>Confirm Password</label>
+      <input type="password" placeholder="Confirm password" required>
+      
+      <button type="submit" class="submit-btn">Sign Up</button>
+    </form>
+  </div>
+</div>
+
+
+<section class=" deals-row">
+  <div class="deals-inner">
+    <!-- left: label + timer -->
+    <div class="deals-left">
+      <h3>Deals and offers</h3>
+      <p>Hygiene equipments</p>
+
+      <div class="timer">
+        <div class="time-box">
+          <div class="num">04</div>
+          <div class="lbl">Days</div>
+        </div>
+        <div class="time-box">
+          <div class="num">13</div>
+          <div class="lbl">Hour</div>
+        </div>
+        <div class="time-box">
+          <div class="num">34</div>
+          <div class="lbl">Min</div>
+        </div>
+        <div class="time-box">
+          <div class="num">56</div>
+          <div class="lbl">Sec</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- right: five tiles -->
+    <div class="deal-tile">
+      <div class="thumb"><img src="assets/watch.png" alt=""></div>
+      <p class="name">Smart watches</p>
+      <div class="off">-25%</div>
+    </div>
+    <div class="deal-tile">
+      <div class="thumb"><img src="assets/laptop.png" alt=""></div>
+      <p class="name">Laptops</p>
+      <div class="off">-15%</div>
+    </div>
+    <div class="deal-tile">
+      <div class="thumb"><img src="assets/camera.png" alt=""></div>
+      <p class="name">GoPro cameras</p>
+      <div class="off">-40%</div>
+    </div>
+    <div class="deal-tile">
+      <div class="thumb"><img src="assets/headphones.png" alt=""></div>
+      <p class="name">Headphones</p>
+      <div class="off">-25%</div>
+    </div>
+    <div class="deal-tile">
+      <div class="thumb"><img src="assets/phone.png" alt=""></div>
+      <p class="name">Canon camerras</p>
+      <div class="off">-25%</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== Home & outdoor + tiles ===================== -->
+<section class="home-grid">
+  <div class="home-inner">
+    <!-- left promo -->
+    <div class="promo-left">
+      <div class="promo-content">
+        <div class="promo-title">Home and outdoor</div>
+        <button class="promo-btn">Source now</button>
+        
+      </div>
+    </div>
+
+    <!-- right 2×4 tiles -->
+    <div class="tiles">
+      <div class="tile">
+        <div class="txt">
+          <p class="title">Soft chairs</p>
+          <p class="from">From USD 19</p>
+        </div>
+        <div class="thumb"><img src="assets/sofa.png" alt=""></div>
+      </div>
+
+      <div class="tile">
+        <div class="txt">
+          <p class="title">Sofa & chair</p>
+          <p class="from">From USD 19</p>
+        </div>
+        <div class="thumb"><img src="assets/soft.png" alt=""></div>
+      </div>
+
+      <div class="tile">
+        <div class="txt">
+          <p class="title">Kitchen dishes</p>
+          <p class="from">From USD 19</p>
+        </div>
+        <div class="thumb"><img src="assets/mug.png" alt=""></div>
+      </div>
+
+      <div class="tile">
+        <div class="txt">
+          <p class="title">Smart watches</p>
+          <p class="from">From USD 19</p>
+        </div>
+        <div class="thumb"><img src="assets/lamp.png" alt=""></div>
+      </div>
+
+      <div class="tile">
+        <div class="txt">
+          <p class="title">Kitchen mixer</p>
+          <p class="from">From USD 100</p>
+        </div>
+        <div class="thumb"><img src="assets/juicer.png" alt=""></div>
+      </div>
+
+      <div class="tile">
+        <div class="txt">
+          <p class="title">Blenders</p>
+          <p class="from">From USD 39</p>
+        </div>
+        <div class="thumb"><img src="assets/coffee.png" alt=""></div>
+      </div>
+
+      <div class="tile">
+        <div class="txt">
+          <p class="title">Home appliance</p>
+          <p class="from">From USD 19</p>
+        </div>
+        <div class="thumb"><img src="assets/rasm.png" alt=""></div>
+      </div>
+
+      <div class="tile">
+        <div class="txt">
+          <p class="title">Coffee maker</p>
+          <p class="from">From USD 10</p>
+        </div>
+        <div class="thumb"><img src="assets/plant.png" alt=""></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== Consumer Electronics + tiles ===================== -->
+<section class="electronics-grid ">
+  <div class="electronics-inner">
+    <!-- left promo -->
+    <div class="electronics-promo">
+      <div class="promo-content">
+        <div class="promo-title">Consumer Electronics & Gadgets</div>
+        <button class="promo-btn">Source now</button>
+      </div>
+    </div>
+
+    <!-- right 2×4 tiles -->
+    <div class="electronics-tiles">
+      <div class="tile">
+        <div class="txt">
+          <p class="title">Smart Watches</p>
+          <p class="from">From USD 199</p>
+        </div>
+        <div class="thumb"><img src="assets/watch.png" alt=""></div>
+      </div>
+
+      <div class="tile">
+        <div class="txt">
+          <p class="title">Cameras</p>
+          <p class="from">From USD 499</p>
+        </div>
+        <div class="thumb"><img src="assets/camera.png" alt=""></div>
+      </div>
+
+      <div class="tile">
+        <div class="txt">
+          <p class="title">Headphones</p>
+          <p class="from">From USD 29</p>
+        </div>
+        <div class="thumb"><img src="assets/headphone w.png" alt=""></div>
+      </div>
+
+      <div class="tile">
+        <div class="txt">
+          <p class="title">Electric Kettles</p>
+          <p class="from">From USD 59</p>
+        </div>
+        <div class="thumb"><img src="assets/electric kettle.png" alt=""></div>
+      </div>
+
+      <div class="tile">
+        <div class="txt">
+          <p class="title">Gaming Set</p>
+          <p class="from">From USD 150</p>
+        </div>
+        <div class="thumb"><img src="assets/headphones.png" alt=""></div>
+      </div>
+
+      <div class="tile">
+        <div class="txt">
+          <p class="title">Laptops & PC</p>
+          <p class="from">From USD 350</p>
+        </div>
+        <div class="thumb"><img src="assets/laptop.png" alt=""></div>
+      </div>
+
+      <div class="tile">
+        <div class="txt">
+          <p class="title">SmartPhones</p>
+          <p class="from">From USD 25</p>
+        </div>
+        <div class="thumb"><img src="assets/phone p.png" alt=""></div>
+      </div>
+
+      <div class="tile">
+        <div class="txt">
+          <p class="title">SmartPhones</p>
+          <p class="from">From USD 299</p>
+        </div>
+        <div class="thumb"><img src="assets/phone n.png" alt=""></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+
+  <section class="feature-section">
+    <!-- LEFT PROMO -->
+    <div class="feature-left" aria-label="feature">
+      <!-- Use this image file: assets/promo-bg.jpg -->
+      <img class="feature-bg" src="assets/image 102.png" alt="warehouse background (feature)">
+      <div class="overlay" aria-hidden="true"></div>
+
+      <div class="feature-copy">
+        <h1>An easy way to send requests to all suppliers</h1>
+        <p>Tell suppliers exactly what you need — get quotes, compare prices and ship faster.</p>
+      </div>
+    </div>
+
+    <!-- RIGHT FORM -->
+    <aside class="inquiry-box" aria-label="inquiry form">
+      <h3>Send quote to suppliers</h3>
+
+      <form id="inquiryForm" novalidate>
+        <div class="field">
+          <input type="text" id="item" name="item" placeholder="What item you need?">
+          <div class="error" id="err-item">Please enter the item.</div>
+        </div>
+
+        <div class="field">
+          <textarea id="details" name="details" placeholder="Type more details"></textarea>
+          <div class="error" id="err-details">Please add details.</div>
+        </div>
+
+        <div class="row">
+          <div class="field small">
+            <input type="number" id="quantity" name="quantity" placeholder="Quantity" min="1">
+            <div class="error" id="err-quantity">Enter a valid quantity.</div>
+          </div>
+
+          <div class="field small">
+            <select id="unit" name="unit">
+              <option value="">Pcs</option>
+              <option value="set">Set</option>
+              <option value="box">Box</option>
+            </select>
+            <div class="error" id="err-unit">Choose a unit.</div>
+          </div>
+        </div>
+
+        <button class="primary-btn" type="submit">Send inquiry</button>
+        <div class="success" id="successMsg">Inquiry sent successfully!</div>
+      </form>
+    </aside>
+  </section>
+
+</div>
+ 
+<!-- Recommended items -->
+<section class="recommend">
+  <div class="container">
+    <h3 class="rec-heading">Recommended items</h3>
+
+    <div class="recommend-grid">
+      <!-- ITEM 1 -->
+      <a href="product-listing.html" class="product-link">
+      <article class="product-item" tabindex="0">
+        <div class="pi-media">
+          <img src="assets/image 34.png" alt="Blue polo t-shirt" loading="lazy">
+          <button class="add-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+        </div>
+        <div class="pi-body">
+          <div class="pi-price">$10.30</div>
+          <p class="pi-desc">T-shirts with multiple colors, for men</p>
+        </div>
+      </article>
+    </a>
+
+      <!-- ITEM 2 -->
+      <article class="product-item" tabindex="0">
+        <div class="pi-media">
+          <img src="assets/jacket.png" alt="Brown winter jacket" loading="lazy">
+          <button class="add-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+        </div>
+        <div class="pi-body">
+          <div class="pi-price">$10.30</div>
+          <p class="pi-desc">Jeans shorts for men blue color</p>
+        </div>
+      </article>
+
+      <!-- ITEM 3 -->
+      <article class="product-item" tabindex="0">
+        <div class="pi-media">
+          <img src="assets/coat.png" alt="Blue blazer" loading="lazy">
+          <button class="add-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+        </div>
+        <div class="pi-body">
+          <div class="pi-price">$12.50</div>
+          <p class="pi-desc">Brown winter coat medium size</p>
+        </div>
+      </article>
+
+      <!-- ITEM 4 -->
+      <article class="product-item" tabindex="0">
+        <div class="pi-media">
+          <img src="assets/wallet.png" alt="Blue leather wallet" loading="lazy">
+          <button class="add-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+        </div>
+        <div class="pi-body">
+          <div class="pi-price">$34.00</div>
+          <p class="pi-desc">Jeans bag for travel for men</p>
+        </div>
+      </article>
+
+      <!-- ITEM 5 -->
+      <a href="product-grid.html" class="product-link">
+      <article class="product-item" tabindex="0">
+        <div class="pi-media">
+          <img src="assets/shirt.png" alt="Denim backpack" loading="lazy">
+          <button class="add-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+        </div>
+        <div class="pi-body">
+          <div class="pi-price">$99.00</div>
+          <p class="pi-desc">Leather wallet</p>
+        </div>
+      </article>
+    </a>
+
+      <!-- ITEM 6 -->
+      <article class="product-item" tabindex="0">
+        <div class="pi-media">
+          <img src="assets/shorts.png" alt="Denim shorts" loading="lazy">
+          <button class="add-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+        </div>
+        <div class="pi-body">
+          <div class="pi-price">$9.99</div>
+          <p class="pi-desc">Classic denim shorts</p>
+        </div>
+      </article>
+
+      <!-- ITEM 7 -->
+      <article class="product-item" tabindex="0">
+        <div class="pi-media">
+          <img src="assets/9.png" alt="Headphones" loading="lazy">
+          <button class="add-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+        </div>
+        <div class="pi-body">
+          <div class="pi-price">$8.99</div>
+          <p class="pi-desc">Over-ear wireless headphones</p>
+        </div>
+      </article>
+
+      <!-- ITEM 8 -->
+      <article class="product-item" tabindex="0">
+        <div class="pi-media">
+          <img src="assets/bag.png" alt="Blue backpack" loading="lazy">
+          <button class="add-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+        </div>
+        <div class="pi-body">
+          <div class="pi-price">$10.30</div>
+          <p class="pi-desc">Compact day backpack</p>
+        </div>
+      </article>
+
+      <!-- ITEM 9 -->
+      <article class="product-item" tabindex="0">
+        <div class="pi-media">
+          <img src="assets/3.png" alt="Clay pot" loading="lazy">
+          <button class="add-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+        </div>
+        <div class="pi-body">
+          <div class="pi-price">$10.30</div>
+          <p class="pi-desc">Handmade clay jar</p>
+        </div>
+      </article>
+
+      <!-- ITEM 10 -->
+      <article class="product-item" tabindex="0">
+        <div class="pi-media">
+          <img src="assets/10.png" alt="Black electric kettle" loading="lazy">
+          <button class="add-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+        </div>
+        <div class="pi-body">
+          <div class="pi-price">$80.95</div>
+          <p class="pi-desc">Electric kettle</p>
+        </div>
+      </article>
+    </div>
+
+    <!-- tiny pager chip like your screenshot (visual only) -->
+    <div class="rec-pager" aria-label="pagination status">
+      <button class="rec-pager-btn" data-dir="prev" aria-label="Previous">‹</button>
+      <span class="rec-pager-status"><b>1</b> / 10</span>
+      <button class="rec-pager-btn" data-dir="next" aria-label="Next">›</button>
+    </div>
+  </div>
+</section>
+
+
+<section class="services-section" >
+    <h3 class="services-heading">Our extra services</h3>
+
+  <div class="services-grid" role="list">
+
+  <!-- Card 1 -->
+  <a class="card" role="listitem" href="#service1" aria-label="Customize Your Products — learn more">
+    <span class="media">
+      <img src="assets/Mask group (1).png" alt="Customize Products">
+    </span>
+    <div class="body">
+      <h3 class="title">Customize   Your  <br> Products</h3>
+    </div>
+
+    <!-- rounded icon (replace svg or use emoji) -->
+    <button class="icon-btn" aria-label="Open customization options">
+      <!-- simple magnifier / action SVG -->
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zM10 14a4 4 0 1 1 0-8 4 4 0 0 1 0 8z"/>
+      </svg>
+    </button>
+  </a>
+
+  <!-- Card 2 -->
+  <a class="card" role="listitem" href="#service2" aria-label="Custom Packaging — learn more">
+    <span class="media">
+      <img src="assets/Mask group (2).png" alt="Custom Packaging">
+    </span>
+    <div class="body">
+      <h3 class="title">Product monitoring and inspection</h3>
+    </div>
+    <button class="icon-btn" aria-label="Open packaging options">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M12 2l8 4v6c0 5-3.58 9.74-8 11-4.42-1.26-8-6-8-11V6l8-4zm0 2.18L6.6 6 12 8.82 17.4 6 12 4.18zM12 10.8L7 8.36v6.28c0 3.1 2.24 6.03 5 7.16 2.76-1.13 5-4.06 5-7.16V8.36L12 10.8z"/>
+      </svg>
+    </button>
+  </a>
+
+  <!-- Card 3 -->
+  <a class="card" role="listitem" href="#service3" aria-label="Private Label Support — learn more">
+    <span class="media">
+      <img src="assets/Mask group copy.png" alt="Private Label">
+    </span>
+    <div class="body">
+      <h3 class="title">Source from industry <br> hub</h3>
+    </div>
+    <button class="icon-btn" aria-label="Open private label options">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M12 12c2.21 0 4-1.79 4-4S14.21 4 12 4 8 5.79 8 8s1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+      </svg>
+    </button>
+  </a>
+
+  <!-- Card 4 -->
+  <a class="card" role="listitem" href="#service4" aria-label="Bulk Discounts — learn more">
+    <span class="media">
+      <img src="assets/image 106.png" alt="Bulk Discounts">
+    </span>
+    <div class="body">
+      <h3 class="title">Fast,Reliable shipping by ocean or air</h3>
+    </div>
+    <button class="icon-btn" aria-label="Open bulk discount options">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M7 18c-1.1 0-2-.9-2-2 0-.2.03-.4.08-.6L12 14l6.92 1.4c.05.2.08.4.08.6 0 1.1-.9 2-2 2H7zM12 12L4 9V7l8-3 8 3v2l-8 3z"/>
+      </svg>
+    </button>
+  </a>
+  </div>
+</section>
+        
+
+    <!-- MIDDLE: Suppliers by region (reused tiles but tighter layout) -->
+    <section class="suppliers">
+      <h3 class="suppliers-title">Suppliers by region</h3>
+      <div class="supplier-grid">
+        
+        <div class="supplier-card">
+          <img src="assets/dubai.png" alt="UAE Flag">
+          <div class="text">
+            <p class="country">Arabic Emirates</p>
+            <p class="domain">shopname.ae</p>
+          </div>
+        </div>
+    
+        <div class="supplier-card">
+          <img src="assets/australia.png" alt="Australia Flag">
+          <div class="text">
+            <p class="country">Australia</p>
+            <p class="domain">shopname.ae</p>
+          </div>
+        </div>
+    
+        <div class="supplier-card">
+          <img src="assets/icon.png" alt="USA Flag">
+          <div class="text">
+            <p class="country">United States</p>
+            <p class="domain">shopname.ae</p>
+          </div>
+        </div>
+    
+        <div class="supplier-card">
+          <img src="assets/russia.png" alt="Russia Flag">
+          <div class="text">
+            <p class="country">Russia</p>
+            <p class="domain">shopname.ru</p>
+          </div>
+        </div>
+
+        <div class="supplier-card">
+          <img src="assets/italy.png" alt="Italy Flag">
+          <div class="text">
+            <p class="country">Italy</p>
+            <p class="domain">denmark.com.dk</p>
+          </div>
+        </div>
+    
+    
+        <div class="supplier-card">
+          <img src="assets/denmark.png" alt="Denmark Flag">
+          <div class="text">
+            <p class="country">Denmark</p>
+            <p class="domain">denmark.com.dk</p>
+          </div>
+        </div>
+    
+        <div class="supplier-card">
+          <img src="assets/france.png" alt="France Flag">
+          <div class="text">
+            <p class="country">France</p>
+            <p class="domain">shopname.com.fr</p>
+          </div>
+        </div>
+    
+        <div class="supplier-card">
+          <img src="assets/dubai.png" alt="UAE Flag">
+          <div class="text">
+            <p class="country">Arabic Emirates</p>
+            <p class="domain">shopname.ae</p>
+          </div>
+        </div>
+    
+        <div class="supplier-card">
+          <img src="assets/china.png" alt="China Flag">
+          <div class="text">
+            <p class="country">China</p>
+            <p class="domain">shopname.ae</p>
+          </div>
+        </div>
+
+        <div class="supplier-card">
+          <img src="assets/england.png" alt="China Flag">
+          <div class="text">
+            <p class="country">Great Britian</p>
+            <p class="domain">shopname.ae</p>
+          </div>
+        </div>
+    
+      </div>
+    </section>
+    
+
+    <!-- RIGHT: Newsletter (keeps your current styles for inputs/buttons) -->
+    <aside class="newsletter">
+      <h4 class="block-title">Subscribe on our newsletter</h4>
+      <p class="newsletter-desc">Get daily news on upcoming offers from many suppliers all over the world</p>
+
+      <form id="newsletter-form" class="newsletter-form" novalidate>
+        <div class="input-row">
+          <input id="newsletter-email" type="email" placeholder="Email" required>
+          <button class="primary-btn" type="submit">Subscribe</button>
+        </div>
+        <div id="newsletter-msg" class="newsletter-msg" role="status" aria-live="polite"></div>
+      </form>
+    </aside>
+  </div>
+</section>
+
+
+
+    <!-- Footer -->
+    <!-- ===== FOOTER TOP (white box) ===== -->
+<div class="footer-box">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <img src="assets/logo.png" alt="Brand" class="brand-logo">
+      
+      <div class="brand-desc">
+        <p>Best information about the company goes here but now lorem ipsum is</p>
+        <div class="social">
+          <a href="https://www.facebook.com/"><img src="assets/facebook3.png" alt="Facebook"></a>
+          <a href="https://twitter.com/"><img src="assets/twitter3.png" alt="Twitter"></a>
+          <a href="https://www.linkedin.com/in/"><img src="assets/linkedin3.png" alt="LinkedIn"></a>
+          <a href="https://www.instagram.com/"><img src="assets/instagram3.png" alt="instagram"></i></a>
+          <a href="https://www.youtube.com/"><img src="assets/youtube3.png" alt="Youtube"></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-links">
+      <div class="col">
+        <h4>About</h4>
+        <ul>
+          <li><a href="#" class="about-link" data-popup="about">About Us</a></li>
+          <li><a href="#" class="about-link" data-popup="store">Find Store</a></li>
+          <li><a href="#" class="about-link" data-popup="categories">Categories</a></li>
+          <li><a href="#" class="about-link" data-popup="blog">Blogs</a></li>
+        </ul>
+      </div>
+
+      <!-- Popup -->
+<div id="aboutPopup" class="about-popup">
+  <div class="about-content">
+    <button id="closeAboutPopup" class="close-btn">✖</button>
+    <div id="aboutContentArea"></div>
+  </div>
+</div> 
+
+      <div class="col">
+        <h4>Partnership</h4>
+        <ul >
+          <li><a href="#" class="footer-link" data-popup="about">About Us</a></li>
+          <li><a href="#" class="footer-link" data-popup="contact">Contact Us</a></li>
+          <li><a href="#" class="footer-link" data-popup="privacy">Privacy Policy</a></li>
+          <li><a href="#" class="footer-link" data-popup="terms">Terms</a></li>
+       </ul>
+      </div>
+      
+
+      <div class="col">
+        <h4>Information</h4>
+        <ul>
+          <li><a href="#" class="info-link" data-info="help">Help Center</a></li>
+          <li><a href="#" class="info-link" data-info="refund">Money Refund</a></li>
+          <li><a href="#" class="info-link" data-info="shipping">Shipping</a></li>
+          <li><a href="#" class="info-link" data-info="contact">Contact Us</a></li>
+        </ul>
+      </div>
+
+      
+
+      <div class="col">
+        <h4>For users</h4>
+        <ul>
+          <li><a href="#">Login</a></li>
+          <li><a href="#">Register</a></li>
+          <li><a href="#">Settings</a></li>
+          <li><a href="#">My Orders</a></li>
+        </ul>
+      </div>
+
+      <div class="col app-col">
+        <h4>Get app</h4>
+        <a href="#"><img src="assets/market-button.png" alt="App Store" class="app-badge"></a>
+        <a href="#"><img src="assets/market-button copy.png" alt="Google Play" class="app-badge"></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Popup -->
+<div id="footerPopup" class="footer-popup">
+  <div class="footer-content">
+    <button id="closeFooterPopup" class="close-btn">✖</button>
+    <div id="popupContentArea"></div>
+  </div>
+</div>
+
+
+<div id="infoPopup" class="info-popup">
+  <div class="popup-content">
+    <button id="closeInfoPopup" class="close-btn">✖</button>
+    <div id="infoPopupContent"></div>
+  </div>
+</div>
+
+
+
+
+<!-- ===== FOOTER BOTTOM (gray strip) ===== -->
+<div class="footer-bottom">
+  <div class="container-bottom">
+    <div class="copyright">© 2023 Ecommerce.</div>
+    <div class="lang">
+      <img src="assets/icon.png" alt="en" class="flag"><span>English</span>
+      <img src="assets/expand_less.png" alt="arrow" class="arrow-icon">
+    </div>
+  </div>
+</div>
+
+
+
+  <!-- Main script -->
+  <script src="js/main.js"></script>
+</body>
+</html>
